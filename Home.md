@@ -1,0 +1,2 @@
+Welcome to the freedom-of-speech wiki!
+Are you tired of comments being deleted? Are you tired of fake reviews? Are you tired of bot networks pushing narratives? Then Freedom of Speech is for you! I've been contemplating this for months. The world needs a platform that is not fungible. I'd like to see this app replace Twitter, Bluesky, Reddit, Facebook and maybe even YouTube if we can figure out hosting.   
